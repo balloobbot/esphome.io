@@ -36,6 +36,10 @@ voice_assistant:
 - **micro_wake_word** (*Optional*, [ID](/guides/configuration-types/#id)): The [micro_wake_word](/components/micro_wake_word/)
   component used for wake word detection. Configuring this allows Home Assistant to change which wake word model is enabled.
 
+- **max_active_wake_words** (*Optional*, int): The number of wake words that can be enabled at the same time. Home
+  Assistant shows one wake word setting for each of them. Each enabled wake word uses more processing time. Requires
+  `micro_wake_word`. Defaults to `2`.
+
 - **wake_word_audio** (*Optional*): Lets Home Assistant verify each wake word that `micro_wake_word` detects. Requires
   `micro_wake_word`. See [Wake Word Verification](#wake-word-verification) below.
 
